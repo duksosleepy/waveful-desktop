@@ -1,0 +1,21 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+language: "typescript"
+
+project:
+  name: "Tauri Frontend"
+  description: "Frontend of the Tauri application"
+
+stack: "frontend"
+
+tags:
+  - "svelte"
+  - "tauri"
+
+type: "application"
+
+tasks:
+  build:
+    command: "cd ../ && bun run build"
+  dev:
+    command: "cd ../ && bun run dev"

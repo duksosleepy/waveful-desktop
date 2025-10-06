@@ -1,0 +1,18 @@
+# https://moonrepo.dev/docs/config/workspace
+$schema: 'https://moonrepo.dev/schemas/workspace.json'
+
+projects:
+  frontend: 'src'
+  backend: 'src-tauri'
+
+vcs: # version control system
+  manager: 'git'
+  provider: 'github'
+  defaultBranch: 'master'
+  hooks:
+    pre-commit:
+      - 'moon run :lint :format --affected --status=staged'
+
+telemetry: false
+
+versionConstraint: '>=1.41.1' # moon minimal version

@@ -1,0 +1,26 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+language: "rust"
+
+project:
+  name: "Tauri Backend"
+  description: "Backend of the Tauri application"
+
+stack: "backend"
+
+tags:
+  - "rust"
+  - "tauri"
+
+type: "application"
+
+platform: "rust"
+
+tasks:
+  build:
+    command: "cargo build"
+  dev:
+    command: "bunx tauri dev"
+
+dependsOn:
+  - "frontend"
